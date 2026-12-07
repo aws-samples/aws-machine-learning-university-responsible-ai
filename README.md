@@ -7,28 +7,28 @@ This repository contains __slides__, __notebooks__, and __data__ for the __Machi
 There are three lectures and one final project for this class.
 
 __Lecture 1__
-| Title | Studio lab |
-| :---: | ---: |
-| Exploratory Data Analysis |  |
-| Final Challenge Day 1 |  |
-| Completed Final Challenge Day 1 |  |
+| Title |
+| :---: |
+| Exploratory Data Analysis |
+| Final Challenge Day 1 |
+| Completed Final Challenge Day 1 |
 
 __Lecture 2__
-| Title | Studio lab |
-| :---: | ---: |
-| Data Preparation |  |
-| Disparate Impact |  |
-| Logistic Regression |  |
-| Final Challenge Day 2 |  |
-| Completed Final Challenge Day 2 |  |
+| Title |
+| :---: |
+| Data Preparation |
+| Disparate Impact |
+| Logistic Regression |
+| Final Challenge Day 2 |
+| Completed Final Challenge Day 2 |
 
 __Lecture 3__
-| Title | Studio lab |
-| :---: | ---: |
-| Equalized Odds |  |
-| SHAP |  |
-| Final Challenge Day 3 |  |
-| Completed Final Challenge Day 3 |  |
+| Title |
+| :---: |
+| Equalized Odds |
+| SHAP |
+| Final Challenge Day 3 |
+| Completed Final Challenge Day 3 |
 
 
 __Final Project:__ Practice working with a "real-world" dataset for the final project. Final project dataset is in the [data/final_project folder](https://github.com/aws-samples/aws-machine-learning-university-responsible-ai/tree/master/data/final_project). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-responsible-ai/blob/main/notebooks/day_1/MLA-RESML-DAY1-FINAL-STUDENT-NB.ipynb).
